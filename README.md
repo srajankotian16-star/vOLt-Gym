@@ -3,8 +3,6 @@
 A full-stack gym app for members: log sessions, track weekly volume and streaks, book classes, and
 sign in with Google. The public site and member portal share one dark, lime-accented design system.
 
-> **Location:** `C:\Users\Shamya Kotian\gym-app` (standalone project — separate from OmniRoute).
-
 ## Stack
 
 | Layer      | Choice                                                       |
@@ -22,7 +20,8 @@ sign in with Google. The public site and member portal share one dark, lime-acce
 ## Quick start
 
 ```bash
-cd "C:\Users\Shamya Kotian\gym-app"
+git clone https://github.com/srajankotian16-star/vOLt-Gym.git
+cd vOLt-Gym
 npm install
 npm run dev
 ```
